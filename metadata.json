@@ -1,0 +1,6 @@
+{
+  "name": "Task Tracker",
+  "description": "A premium SaaS-quality Task Tracker Web Application featuring live analytics, customizable categories, priority colors, dark mode, keyboard shortcuts, and activity logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
